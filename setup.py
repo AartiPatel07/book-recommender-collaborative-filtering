@@ -61,7 +61,7 @@ def main():
         browser_thread.start()
         
         # Run the Flask app
-        app.run(debug=True, host='0.0.0.0', port=5000)
+        app.run(host='127.0.0.1', port=5000)
         
     except ImportError as e:
         print(f"Error importing app: {e}")
